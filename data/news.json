@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto_2dd230dbf064b2f040",
+    "category": "accident",
+    "title": "24 ชั่วโมงข่าว 91 ประจำวันที่ 11 ธันวาคม 2569 | สวพ.FM91 - LINE TODAY",
+    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "cover": "assets/news/auto_2dd230dbf064b2f040.webp",
+    "content": [
+      {
+        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
+      }
+    ],
+    "publishedAt": "2026-12-11T23:01:07+00:00",
+    "views": 0,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56U2FfdU9JQ1VRVVl4NTJnaTFKVldOdS1RTFd3dlFXMzRsWmVFWnFQT3JHUjZpZmxxeWJEMGhCakZkRWtUQmNTTXZ2R0RGaEJjNDhFbElR?oc=5",
+    "sourceName": "Google News",
+    "automated": true
+  },
+  {
     "id": "auto_7ede084affb788205c",
     "category": "entertainment",
     "title": "เปิดเหตุผลควรดูซีรีส์ใหม่ Tantara คนบันเทิงเริงฝัน - TrueID InTrend",
@@ -296,26 +316,6 @@
     "publishedAt": "2026-12-04T07:05:24+00:00",
     "views": 0,
     "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZkFBMk96VlhNeG1kajZRRHQwUHFXVXYxMjJvYUpZbEJBc3I5a1l4X2s0X3ZZSGdpOGZjVWZGU3RMVFRsbm5NX0hwdG4tOTRybExZeGFDbkRFRjlCZ1JIY0pKOWZwLVl5Zzl0Vw?oc=5",
-    "sourceName": "Google News",
-    "automated": true
-  },
-  {
-    "id": "auto_c00e135019bd9d6480",
-    "category": "accident",
-    "title": "ระเบียบใหม่เกี่ยวกับการจัดสรรบุคลากรสำหรับการดำเนินงานสถานีวิทยุระดับชุมชน - Vietnam.vn",
-    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "cover": "assets/news/auto_c00e135019bd9d6480.webp",
-    "content": [
-      {
-        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
-      }
-    ],
-    "publishedAt": "2026-12-03T03:45:25+00:00",
-    "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTlRMUzlnMllBVTJkQndsdFdrLTlHbEtudEJMZE52c3kyYzBfX29semlWa1poSHlwdktKRklmUmxvcXVuaXEzNWtNZG8wS2FqRk9vN0xUUVk4MUE3a05xcE12WUc4THd3NVRxVVBZcE43cnYtNll3SElfenpyaXFaUnNkdGVpeVMxVkI3eW95aUE3Vzg?oc=5",
     "sourceName": "Google News",
     "automated": true
   }
