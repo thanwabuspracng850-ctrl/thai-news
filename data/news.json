@@ -60,6 +60,26 @@
     "automated": true
   },
   {
+    "id": "auto_c9177affe8711e0014",
+    "category": "entertainment",
+    "title": "ประวัติ ซอลฮยอน (Seol Hyun) จากซีรีส์ Tantara คนบันเทิงเริงฝัน - TrueID",
+    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "cover": "assets/news/auto_c9177affe8711e0014.webp",
+    "content": [
+      {
+        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
+      }
+    ],
+    "publishedAt": "2026-12-18T08:00:00+00:00",
+    "views": 0,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tZmREdFF3dFpfYUJIcC1YY0ZhNldNczE0STNDMGtDT21UWjZWbmpTWmhNbG9BTXFMQUtBcFJTZllJclR1ZmpnSWdhOVo4ekVTRGtwN2Zid2FDZW5vQ2NxTEVB?oc=5",
+    "sourceName": "Google News",
+    "automated": true
+  },
+  {
     "id": "auto_325214bf2fc51f3cf9",
     "category": "politics",
     "title": "การให้ความช่วยเหลือทางกฎหมายแก่ชุมชนชนกลุ่มน้อย - Vietnam.vn",
@@ -96,26 +116,6 @@
     "publishedAt": "2026-12-18T03:00:00+00:00",
     "views": 0,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByTi1zcFlWZk9VSHQyRTE5VHUtS2p1QUFpUHRYMGY1REFvUG5GSkJncm5BV0FZa2NaNXc4X0JjYk5TVzUwRjM3SzZUXzhvYmhoTU9HSXJlYWJMRks3bXc1WHpB?oc=5",
-    "sourceName": "Google News",
-    "automated": true
-  },
-  {
-    "id": "auto_a57264f52bef474dff",
-    "category": "entertainment",
-    "title": "ประวัติ \"หรงจื่อซาน\" พระเอกจีนดาวรุ่ง สร้างชื่อจากนายแบบเด็ก เปิดผลงานสุดปัง - Thaiger",
-    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "cover": "assets/news/auto_a57264f52bef474dff.webp",
-    "content": [
-      {
-        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
-      }
-    ],
-    "publishedAt": "2026-12-17T10:50:00+00:00",
-    "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NZWVPc1ZWTTlKZ3lhdWUzYl9DVWh2TmlhZnNXS3hVWVNhazdIQlpiUGxRVjRiZWE3cGtReTFva0ZwMm5EZGpTd0RJZzMwUXE5?oc=5",
     "sourceName": "Google News",
     "automated": true
   },
