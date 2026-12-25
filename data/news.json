@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto_8cdd6590b976198b55",
+    "category": "accident",
+    "title": "24 ชั่วโมงข่าว 91 ประจำวันที่ 24 ธันวาคม 2569 | สวพ.FM91 - LINE TODAY",
+    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "cover": "assets/news/auto_8cdd6590b976198b55.webp",
+    "content": [
+      {
+        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
+      }
+    ],
+    "publishedAt": "2026-12-24T22:53:12+00:00",
+    "views": 0,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IWS10ZGh5bEJuVDVhYktPNGxkMWxMSTU2NG1kVUxLTDJ6OF9qV2ZKRkpWcVlPcVJORWNoUEJoYmNVM2VHZmIyUzFwRmhtNUdYZUphVGNR?oc=5",
+    "sourceName": "Google News",
+    "automated": true
+  },
+  {
     "id": "auto_16323f864dea532e75",
     "category": "society",
     "title": "‘กลุ่มบริษัทศรีตรัง’ โชว์ศักยภาพองค์กรยั่งยืน คว้า 29 รางวัลเกียรติยศ CSR-DIW 2026 - ThaiPublica",
@@ -16,26 +36,6 @@
     "publishedAt": "2026-12-24T12:52:59+00:00",
     "views": 0,
     "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzZWdFVDJBYUdtdlIzSVcxTWN3eFZEa0pycGdKLUlpQk1yOUF1WThNSFAwYzIyTU9wZGJCQ1d6WUlYUU15WUZRdmJJUkRqZWtVSHp0WTY5RDUwTUpPQk1BRFFEZC0zcHFMRExNTGxn?oc=5",
-    "sourceName": "Google News",
-    "automated": true
-  },
-  {
-    "id": "auto_c196afcb5f7ef158dc",
-    "category": "economy",
-    "title": "ด่วน! กนง. มติเอกฉันท์ตรึงดอกเบี้ย 1% หนุนเศรษฐกิจฟื้นตัว | ข่าวหุ้นธุรกิจ - LINE TODAY",
-    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "cover": "assets/news/auto_c196afcb5f7ef158dc.webp",
-    "content": [
-      {
-        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
-      }
-    ],
-    "publishedAt": "2026-12-24T11:55:33+00:00",
-    "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2bllfQ2RSa2N6OWdEWU1JM2Y3OVJJV1JHVjhreE5RNHM2VjlQTUNRdUFyU0ROemF5eTg5RURXYWFVMTc0OEZpeUQ2VHVWd3NvelNpWk1n?oc=5",
     "sourceName": "Google News",
     "automated": true
   },
@@ -100,22 +100,22 @@
     "automated": true
   },
   {
-    "id": "auto_a9f789b9bfb576bebd",
+    "id": "auto_59cb7dfc55e6cd13ad",
     "category": "economy",
-    "title": "โลกเปลี่ยนทิศ! เมื่อยุคโลกาภิวัตน์สิ้นสุดลง จุดเปลี่ยนเศรษฐกิจ ทองคำก้าวสู่บทบาทใหม่ 📌 ฮั่วเซ่งเฮง จับสัญญาณเศรษฐกิจโลกเข้าจุดเปลี่ยนครั้งสำคัญ หลัง เจดี แวนซ์ รองประธานาธิบดีสหรัฐฯ กล่าวว่า “The era of globalism is over” หรือยุคโลกาภิวัตน์ได้สิ้นสุดลงแล้ว สะท้อนทิศทางนโยบายเศรษฐกิจสหรัฐฯ ที่มุ่งปกป้องอุตสาหกรรมและแรงงานภายในประเทศมากขึ้น นอกจากนี้ แวนซ์ ยังเตือนว่า หากผลประโยชน์จากการเติบโตทางเศรษฐกิจและเทคโนโลยี AI กระจุกตัวอยู่กับบริษัทขนาดใหญ่และผู้ถือหุ้น ขณะที่แรงงานไม่ได้รับผลตอบแทนอย่างเหมาะสม อาจทำให้ประชาชนสูญเสียความเชื่อมั่นต่อระบบทุนนิยม และหันไปสนับสนุนแนวคิดสังคมนิยมที่ให้ความสำคัญกับการลดความเหลื่อมล้ำและการกระจายความมั่งคั่งมากขึ้น ทั้งการลดการพึ่งพาโลกาภิวัตน์และแรงกดดันให้กระจายผลประโยชน์สู่แรงงาน อาจนำไปสู่การเปลี่ยนแปลงโครงสร้างต้นทุนและกำไรของภาคธุรกิจ ตลอดจนทิศทางเงินเฟ้อและอัตราดอกเบี้ย ซึ่งล้วนเป็นตัวแปรสำคัญต่อทิศทางตลาดหุ้นและทองคำ โดยสามารถวิเคราะห์ผลกระทบได้ดังนี้ 📌 โลกกำลังเปลี่ยนจากการแข่งขันด้านประสิทธิภาพ สู่ความมั่นคงทางเศรษฐกิจ ตลอดหลายทศวรรษที่ผ - Facebook",
-    "description": "โลกเปลี่ยนทิศ! เมื่อยุคโลกาภิวัตน์สิ้นสุดลง จุดเปลี่ยนเศรษฐกิจ ทองคำก้าวสู่บทบาทใหม่ 📌 ฮั่วเซ่งเฮง จับสัญญาณเศรษฐกิจโลกเข้าจุดเปลี่ยนครั้งสำคัญ หลัง เจดี แวนซ์ รองประธานาธิบดีสหรัฐฯ กล่าวว่า “The era of globalism is over” หรือยุคโลกาภิวัตน์ได้สิ้นสุดลงแล้ว สะท้อนทิศทางนโยบายเศรษฐกิจสหรัฐฯ ที่มุ่งปกป้องอุตสาหกรรมและแรงงานภายในประเทศมากขึ้น นอกจากนี้ แวนซ์ ยังเตือนว่า หากผลประโยชน์จากการเติบโตทางเศรษฐกิจและเทคโนโลยี AI กระจุกตัวอยู่กับบริษัทขนาดใหญ่และผู้ถือหุ้น ขณะที่แรงงานไม่ได้รับผลตอบแทนอย่างเหมาะสม อาจทำให้ประชาชนสูญเสียความเชื่อมั่นต่อระบบทุนนิยม และหันไปสนับสนุนแนวคิดสังคมนิยมที่ให้ความสำคัญกับการลดความเหลื่อมล้ำและการกระจายความมั่งคั่งมากขึ้น ทั้งการลดการพึ่งพาโลกาภิวัตน์และแรงกดดันให้กระจายผลประโยชน์สู่แรงงาน อาจนำไปสู่การเปลี่ยนแปลงโครงสร้างต้นทุนและกำไรของภาคธุรกิจ ตลอดจนทิศทางเงินเฟ้อและอัตราดอกเบี้ย ซึ่งล้วนเป็นตัวแปรสำคัญต่อทิศทางตลาดหุ้นและทองคำ โดยสามารถวิเคราะห์ผลกระทบได้ด",
-    "cover": "assets/news/auto_a9f789b9bfb576bebd.webp",
+    "title": "DrJaguar8 | ข้อมูลเชิงลึกตลาด: หลังปิดตลาด: โจทย์ยากของวอลล์สตรีทในช่วงคริสต์มาส เมื่อข่าวเศรษฐกิจดีมาพร้อมต้นทุน 122326 - Moomoo",
+    "description": "DrJaguar8 | ข้อมูลเชิงลึกตลาด: หลังปิดตลาด: โจทย์ยากของวอลล์สตรีทในช่วงคริสต์มาส เมื่อข่าวเศรษฐกิจดีมาพร้อมต้นทุน 122326 Moomoo",
+    "cover": "assets/news/auto_59cb7dfc55e6cd13ad.webp",
     "content": [
       {
-        "text": "โลกเปลี่ยนทิศ! เมื่อยุคโลกาภิวัตน์สิ้นสุดลง จุดเปลี่ยนเศรษฐกิจ ทองคำก้าวสู่บทบาทใหม่ 📌 ฮั่วเซ่งเฮง จับสัญญาณเศรษฐกิจโลกเข้าจุดเปลี่ยนครั้งสำคัญ หลัง เจดี แวนซ์ รองประธานาธิบดีสหรัฐฯ กล่าวว่า “The era of globalism is over” หรือยุคโลกาภิวัตน์ได้สิ้นสุดลงแล้ว สะท้อนทิศทางนโยบายเศรษฐกิจสหรัฐฯ ที่มุ่งปกป้องอุตสาหกรรมและแรงงานภายในประเทศมากขึ้น นอกจากนี้ แวนซ์ ยังเตือนว่า หากผลประโยชน์จากการเติบโตทางเศรษฐกิจและเทคโนโลยี AI กระจุกตัวอยู่กับบริษัทขนาดใหญ่และผู้ถือหุ้น ขณะที่แรงงานไม่ได้รับผลตอบแทนอย่างเหมาะสม อาจทำให้ประชาชนสูญเสียความเชื่อมั่นต่อระบบทุนนิยม และหันไปสนับสนุนแนวคิดสังคมนิยมที่ให้ความสำคัญกับการลดความเหลื่อมล้ำและการกระจายความมั่งคั่งมากขึ้น ทั้งการลดการพึ่งพาโลกาภิวัตน์และแรงกดดันให้กระจายผลประโยชน์สู่แรงงาน อาจนำไปสู่การเปลี่ยนแปลงโครงสร้างต้นทุนและกำไรของภาคธุรกิจ ตลอดจนทิศทางเงินเฟ้อและอัตราดอกเบี้ย ซึ่งล้วนเป็นตัวแปรสำคัญต่อทิศทางตลาดหุ้นและทองคำ โดยสามารถวิเคราะห์ผลกระทบได้ด"
+        "text": "DrJaguar8 | ข้อมูลเชิงลึกตลาด: หลังปิดตลาด: โจทย์ยากของวอลล์สตรีทในช่วงคริสต์มาส เมื่อข่าวเศรษฐกิจดีมาพร้อมต้นทุน 122326 Moomoo"
       },
       {
         "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
       }
     ],
-    "publishedAt": "2026-12-24T07:00:00+00:00",
+    "publishedAt": "2026-12-24T05:41:37+00:00",
     "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwhBVV95cUxNQ1c3VU9ZcS1sNHBKemo4dVV5NWd2WjdjODhtX2ZETGxwVFJxWVdyYTBGOXZRWk9MSmlXMGM1YU1PbjZZZkJrMzNWQ0FYYWNnemF2MzNjOUhnMVY5NS1UR1FuYmpxdjVpVmN6UHNkVW15VEJJM2R4NkFvLWR4ck9ydEFxTTdVUW8yNlFkWUJzaGpfNE9qc1E2b2g5dVJwelp1Zm9BdWJkZnVDNW1YS1Nla0FGUW8zakszNVFwa3ZvbFJHRzJNMHhCQ1pvTHBJbkFKYTFRYzI2T29ySnVuLVFJd054aEszN0JrZ2toTnBrTnFtbFpKOGNvMGpTRVRLQ2hfVHNxNm5xVFIwZUgwaHU2YVFKeG03a2Q4cGdoOWd4X2dLSEFjRDhBYTJDQ3ZZMWp5NERjMWhTVzVDOXRZUWNLSHg0LVp1VzliM0ljLXlvYzNMcV9Ob0hBWlEyT3N2d09KaUN3WFNHdDFXZjNYSS04a09neVZKWVAzS2ZtUHVPd1VyWkhIa0JYQnpPYXFhdFViM1VkNUhtTDJ2OHNVSTJoMFNHZVBPSG92bm5ZUGJFQldhYmxUZkdmY2pYWnRWemdXaHo5Vmc2ZkZvdWl1ak4tNHhWOHYxbjZ1RW1VeHBRREV5amcwOERhYVZoYXBDbnVoS3I0bHpGUm1hZm1ndWplUDdVZE9Pcm5EOEI3TXo0OGE3OUQ2cndWWElSTXJIN25mbVdJM25KQVhJcEs3ZEtlamtVTldXMkR2amNTLS1OTFFIT2ZLNzFsa1gzTHI4R1JlSXN0NklOdlZxcUF5MmJ1RkxFSjFKTThlV3NrMGIzUHROQ3F0ZkduVTZwaVlYbVhOSlJkV29ubGZNWVd1ZlJna3l2X19xTl9yMzE3T2tuUXdjY0RockdKM0xLdm1PY1lFQTl5Ry1wQTRWNVNacnI0ZXpIMnFiUHRydngtaWtlTVByV2tZLWI5ZzVfQnk5M28wVDYwYTZlVjExd1dDSU40LU5OWVZDRzd1aFpOZFZoMDlDLVVvWHd1d0ZzM2RYQzlxMFRqeko0ZDBiQWE0bFZXWmN4VHBfQVAybDlJSFVEeENJTms5OUYxeWxlTkU1YlZvWTIyTFg5QkpFZXEtcmE5V3NuY21zcDZFU05xV3BLcW81Y24xd0MtR2tTdmtoaEVyLTZmdWg5eHVacnJZVnp2b3doUXJISFpaMUsxTncxYWdmUnB4dVFEZTlYeTdxSkNXRDdCT1p1RTJkaU81N3hpY0ZpN2RQdTc1YnhHaGtvemtXT1JmSkFMNS16dzB2a2Q0THBpY09iaF9VMW9DcTNCRXFqTS04ZlR4SmhRTl8zUzJITGtqZ2VfQnNWUEdJbTlLejBrQlYyRC1Rdkk?oc=5",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXZIZ2hnZ25ZeDQtaUZMTFJNRGRVWkhIQ041ZWxTQXRSWmNfWGRscnJDWHdnOXh2T0JLcW1uN1BfR3FOSXNGM2lZVm8wTTMtSUY5UWFGLWVmNmhWRGdUQk9fblcxS2pJdkYxcXZzdTI5M0dkYzNjX2lfdjFYYXVFbEVkdWJMMTJiRlNIWi05c0VkNEUtakdkMTdsTzN2NFl6NWJmRFpub1NSanNvd2s2aFRhd0J1NE5kS2ZWUGdBQkswYTNS?oc=5",
     "sourceName": "Google News",
     "automated": true
   },
@@ -160,6 +160,26 @@
     "automated": true
   },
   {
+    "id": "auto_b6b6ccabf1b7c95e0e",
+    "category": "economy",
+    "title": "กนง.แง้มประตูขึ้นดอกเบี้ยปี 2570 | ข่าวหุ้นธุรกิจ - LINE TODAY",
+    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "cover": "assets/news/auto_b6b6ccabf1b7c95e0e.webp",
+    "content": [
+      {
+        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
+      }
+    ],
+    "publishedAt": "2026-12-23T08:00:00+00:00",
+    "views": 0,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWGE0Q3lPTkNVN0tVN0ZDN0JkaDg2cTdzYW9WaUpoZ2tvWUFQODBtZmxaSXZEVEp1Z0hrOS1RZjdCSk04TmFCOVhtUHN2aElGZV9DbnBMT0cwTVA1dHpaUTA4SjgzWXFUQ3c2OVlheDV3LU5GWFpxRDVsNGM4clhEXw?oc=5",
+    "sourceName": "Google News",
+    "automated": true
+  },
+  {
     "id": "auto_191f245233ff5a84b0",
     "category": "international",
     "title": "บันทึกปี 2569 โลกเผชิญ 10 จุดเปลี่ยนใหญ่ ตั้งแต่สงครามถึง AI - Thai PBS",
@@ -176,26 +196,6 @@
     "publishedAt": "2026-12-23T02:00:00+00:00",
     "views": 0,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Zd055cEo5emhXekNZdWRMZVJOZGd6a1VkU2Nrb3VVMTM1YXgweEh5VzlzblVIRHg0S2puOHR1VTF2U2c0VFlGVUVQN1Vla3VQZkp2QUdYaG4?oc=5",
-    "sourceName": "Google News",
-    "automated": true
-  },
-  {
-    "id": "auto_30385ed6956b6e8450",
-    "category": "accident",
-    "title": "รถยนต์ไฟฟ้าที่จมอยู่ในน้ำทะเลมีความเสี่ยงต่อการเกิดไฟไหม้และการระเบิดอย่างไรบ้าง? - Vietnam.vn",
-    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "cover": "assets/news/auto_30385ed6956b6e8450.webp",
-    "content": [
-      {
-        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
-      }
-    ],
-    "publishedAt": "2026-12-22T05:45:47+00:00",
-    "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW8ydVRzcEhyaGw0dTdFTW1WcUR1QnVBdmdGV1dYQXV4dlEtMWEwUHJtNTFyRVBwdG94eC05U3d6bzFZZzZBUWlCbzI0N2JXc2s0VmExbl9lbk53UDdHcmp6cVV3SktuUkxvTWxlX2dWem5Fc293TGtwQ01pRE9aYWdwV2ljbWlq?oc=5",
     "sourceName": "Google News",
     "automated": true
   },
