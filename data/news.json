@@ -80,6 +80,26 @@
     "automated": true
   },
   {
+    "id": "auto_68ca2b4d8aa22541b4",
+    "category": "society",
+    "title": "BIC คว้ารางวัล CSR-DIW Continuous Award ต่อเนื่องเป็นปีที่ 5 | The Better - LINE TODAY",
+    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "cover": "assets/news/auto_68ca2b4d8aa22541b4.webp",
+    "content": [
+      {
+        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
+      }
+    ],
+    "publishedAt": "2026-12-28T10:39:39+00:00",
+    "views": 0,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nWUlkUlR2SGE0V1VKVGREWDZUVlFnUk5GVHVjSzFmYUtrTE1aRHJYS0wwSzExWG5vTkU3TjFNeURjc1djX3RsQjBDYlN0NjNxZnF6Y1FB?oc=5",
+    "sourceName": "Google News",
+    "automated": true
+  },
+  {
     "id": "auto_a15b80b6fab6aa0d3c",
     "category": "society",
     "title": "BIC คว้ารางวัล CSR-DIW Continuous Award ต่อเนื่องเป็นปีที่ 5 - THE BETTER",
@@ -96,26 +116,6 @@
     "publishedAt": "2026-12-28T10:21:00+00:00",
     "views": 0,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53eGpzRkMtSmZlSXk4RnNHX1cxRnM5VkgtMlhub3VXREFDNzhVTENwLUtNaTJSYUlET25DUmlHS0VnZlJ1NWFEVkE4dFJPSnR5NWNYaDlRTFFKMWNfSkE?oc=5",
-    "sourceName": "Google News",
-    "automated": true
-  },
-  {
-    "id": "auto_5d1b6c21e7ac792201",
-    "category": "society",
-    "title": "BIC คว้ารางวัล CSR-DIW ปีที่ 5 ใช้พลังงานสะอาดหนุนเกษตรปลอดภัย - posttoday",
-    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "cover": "assets/news/auto_5d1b6c21e7ac792201.webp",
-    "content": [
-      {
-        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
-      }
-    ],
-    "publishedAt": "2026-12-28T03:51:00+00:00",
-    "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DcldBT0l1TF95ZG1iaURaVFo1NlNqcDBoTjdwc1RkVmFfSFRnM05TenN6R0VrOS1LaUh6UzRMeXJ5MVBzMFhRNmxkN1R4dmctUzdZ?oc=5",
     "sourceName": "Google News",
     "automated": true
   },
