@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto_350d6005bce063232d",
+    "category": "society",
+    "title": "‘BIC’ คว้ารางวัล ‘CSR-DIW Continuous Award’ ต่อเนื่องเป็นปีที่ 5 | The Bangkok Insight - LINE TODAY",
+    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "cover": "assets/news/auto_350d6005bce063232d.webp",
+    "content": [
+      {
+        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
+      }
+    ],
+    "publishedAt": "2026-12-30T03:53:16+00:00",
+    "views": 0,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3MVBCNmdXZkxYWGxtNXdkekVXbnFXekFjRGc2MHRwWUVPcjR3Y3pJZGlRZjFfRkhTTVlLM0lkUlU2aFU4NmN4a2FWQTNob1Rkb0hUMG1B?oc=5",
+    "sourceName": "Google News",
+    "automated": true
+  },
+  {
     "id": "auto_40884e483b9f0a3219",
     "category": "sports",
     "title": "นักกีฬายิงปืน ตรินห์ ทู วินห์ ได้รับรางวัลนักกีฬาดีเด่นของประเทศติดต่อกันถึงสามปี - Vietnam.vn",
@@ -96,26 +116,6 @@
     "publishedAt": "2026-12-28T10:39:39+00:00",
     "views": 0,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nWUlkUlR2SGE0V1VKVGREWDZUVlFnUk5GVHVjSzFmYUtrTE1aRHJYS0wwSzExWG5vTkU3TjFNeURjc1djX3RsQjBDYlN0NjNxZnF6Y1FB?oc=5",
-    "sourceName": "Google News",
-    "automated": true
-  },
-  {
-    "id": "auto_a15b80b6fab6aa0d3c",
-    "category": "society",
-    "title": "BIC คว้ารางวัล CSR-DIW Continuous Award ต่อเนื่องเป็นปีที่ 5 - THE BETTER",
-    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "cover": "assets/news/auto_a15b80b6fab6aa0d3c.webp",
-    "content": [
-      {
-        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
-      }
-    ],
-    "publishedAt": "2026-12-28T10:21:00+00:00",
-    "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53eGpzRkMtSmZlSXk4RnNHX1cxRnM5VkgtMlhub3VXREFDNzhVTENwLUtNaTJSYUlET25DUmlHS0VnZlJ1NWFEVkE4dFJPSnR5NWNYaDlRTFFKMWNfSkE?oc=5",
     "sourceName": "Google News",
     "automated": true
   },
