@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto_a6eb04091cf87e2f11",
+    "category": "entertainment",
+    "title": "Jung Seo-yeon จองซอยอน เชียร์ลีดเดอร์สาวสวยจากเกาหลีใต้ - TrueID InTrend",
+    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "cover": "assets/news/auto_a6eb04091cf87e2f11.webp",
+    "content": [
+      {
+        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+      },
+      {
+        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
+      }
+    ],
+    "publishedAt": "2027-01-02T04:14:56+00:00",
+    "views": 0,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxQaUN1Z2Vnd1NrOWo5TDhfUENNS3FPRXRCNDRlY0l3T0J2TkJ5NGxqT3hfZU92OEVPOUQ0bnJFMmYwSUFrWHFrZmZEMVREdXEwVkl0WW5KMzRYNVpvbEhONlFsU2hfdHhBcHh5RC1BXzltLVRvbnlhSGU0am9pQ1dWTHZHZmJxdGwxQzlMdU03eG15cElNcmVteDgwb3BsSkE3S1Q2MWgtZkhHRFhRYmlJZGM1UkVpVkVjeE41TlR5WG8wclRZSVYtUmt1RnZ0S3o5aHlXeUxzSlEwaUhTdmtjRDRUa1Q3aGdnNXN1SzFsLUtIOExMYUoxeFN5eUllSnI0V2Q1bTBieHpnY0R3QjcyQjdTenViNUxVRmhCQVhBZkRpRjJIWFZIOVV6Y0RkWjgxODViWXp5NV9wbVJZalBKUGtaU3RTc1ZpY2RpY0RxRXZ2RjluR2N2cG9IUXRQX0VpeHV6V2o0QmZjRzQ5OURjaFkyNENRbWNSbldZc0xwZk5wWHBMZUF4YnpDaE03cjBPQWFhR2J0U2JSVWdFTzZWYjRLTzhKYlBPdHhVZTJUaFV2cUVOTl9TeEViMHNjVVNQMUVvaUU4UGZ4WUNIRGdCbVN1VkstVlpWd2RMZ0RobE5xaWY5bzBMY3ZkUVB0b0doS004YUtHcVFJM3ZXRzBHVGhPdHR5SEhuTjZNNzY3azMyQTdCR2xFYnpGWTM3cTE0VTdtTlBKeDZ4bVYxSlFtdlNrbS03aFRLVllGMFhYbnJ2b2hvZnFmOVFIOFM5TEpMU3JvUS1qa0xPQVU?oc=5",
+    "sourceName": "Google News",
+    "automated": true
+  },
+  {
     "id": "auto_01bdbfde399ae6b1d7",
     "category": "sports",
     "title": "กีฬาเวียดนามในปี 2026: ไฮไลท์ความสำเร็จและความจำเป็นในการพัฒนาอย่างยั่งยืน - Vietnam.vn",
@@ -76,26 +96,6 @@
     "publishedAt": "2026-12-31T15:19:37+00:00",
     "views": 0,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UcWMyUlhuNDQ4a2JJUVlFVl92T011a1pJLUkyMFdHTjdVTmt1NnhNeXFGbDVSZU8xbm9R?oc=5",
-    "sourceName": "Google News",
-    "automated": true
-  },
-  {
-    "id": "auto_69aa9003f68029fe85",
-    "category": "entertainment",
-    "title": "รวมเรื่องราวบันเทิงปี 2569 ทายาทดาราโตแล้ว! เปิดบ้านสวนพระเอกดัง และซีรีส์ระดับตำนาน - Sanook",
-    "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "cover": "assets/news/auto_69aa9003f68029fe85.webp",
-    "content": [
-      {
-        "text": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-      },
-      {
-        "text": "หมายเหตุ: THAI NEWS สรุป/รวบรวมจากข้อมูลที่เผยแพร่โดยแหล่งข่าวต้นทาง ควรตรวจสอบรายละเอียดกับต้นทางก่อนนำข้อมูลไปใช้อ้างอิง"
-      }
-    ],
-    "publishedAt": "2026-12-30T10:29:51+00:00",
-    "views": 0,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QRS1QSF9PQlNqbFA1VkxNektEZTRTUUJ2cVdpcHBFRC1ha0NFRTh3eHN6SG90Rzd1Wk1MQjJ5bjVHd05NbVJ1b0FyNWI?oc=5",
     "sourceName": "Google News",
     "automated": true
   },
